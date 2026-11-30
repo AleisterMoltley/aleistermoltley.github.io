@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <title>Tinta</title>
   <link rel="icon" href="favicon.svg" />
-  <script type="module" crossorigin src="./assets/index-CF1wQfyy.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BMDMDImg.css">
+  <script type="module" crossorigin src="./assets/index-Vi5JxNU4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BFLESDa_.css">
 </head>
 <body>
   <div id="game-container">
@@ -22,13 +22,14 @@
       <p id="skyline" aria-label="Time"></p>
       <p id="status"></p>
       <p id="demo-tag" hidden>DEMO</p>
-      <button id="play" type="button" disabled>Play</button>
+      <div class="land-actions">
+        <button id="play" type="button" disabled>Play</button>
+        <button id="tune" type="button">Options</button>
+        <button id="how" type="button">How to play</button>
+      </div>
+      <p id="menu-line"></p>
       <p id="law"></p>
       <p id="hidden"></p>
-      <details>
-        <summary>How to play</summary>
-        <p id="howto"></p>
-      </details>
     </div>
   </section>
 
@@ -46,11 +47,13 @@
             <span data-phase></span>
           </span>
         </div>
+        <p id="menu-chip"></p>
       </div>
       <div id="stars" aria-label="Wanted"></div>
       <p id="cash"></p>
     </header>
     <div id="health" aria-label="Health"><span></span></div>
+    <div id="hurt" hidden></div>
     <p id="job"></p>
     <p id="weapon"></p>
     <p id="prompt"></p>
@@ -81,6 +84,7 @@
       <i id="wheel-knob"></i>
     </div>
     <div id="slots" aria-label="Weapons">
+      <button id="touch-arms" type="button">Arms</button>
       <button type="button" class="slot" data-edge="Digit1" hidden></button>
       <button type="button" class="slot" data-edge="Digit2" hidden></button>
       <button type="button" class="slot" data-edge="Digit3" hidden></button>
@@ -103,12 +107,24 @@
     </div>
   </div>
   <div id="pause" hidden>
-    <div class="paper">
+    <div class="paper menu-card">
+      <p class="mark" id="pause-mark"></p>
       <h2 id="pause-title"></h2>
+      <p id="pause-where"></p>
       <div class="pause-actions">
         <button id="pause-resume" type="button"></button>
+        <button id="pause-options" type="button"></button>
+        <button id="pause-help" type="button"></button>
         <button id="pause-full" type="button"></button>
       </div>
+    </div>
+  </div>
+  <div id="deck" hidden>
+    <div class="paper menu-card">
+      <p class="mark" id="deck-mark"></p>
+      <h2 id="deck-title"></h2>
+      <div id="deck-body"></div>
+      <button id="deck-close" type="button" class="close"></button>
     </div>
   </div>
   <script>
